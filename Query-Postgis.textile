@@ -1,3 +1,6 @@
 **Result GeoJSON**
 
 <pre>SELECT ST_AsGeoJSON(geom,4326) as geom from nm_table</pre>
+
+**Result Text **
+<pre>SELECT ST_AsText(ST_Transform(ST_SetSRID(geom, 3400), 4326)) as geom from adm_desa limit 2</pre>
