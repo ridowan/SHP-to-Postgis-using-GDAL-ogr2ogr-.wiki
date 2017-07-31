@@ -12,6 +12,14 @@ Ket :
 * -nln nama_table_save : memberikan nama table hasil import file shp di database
 * -overwrite : menulis ke db
 
+**Melihat file shp dengan ogrinfo**
+<pre>ogrinfo -al -ro -so file_shp.shp</pre>
+
+Ket : 
+* -ro : view all data shp
+* -so : view all tipe data shp
+
+
 PUSTAKA :
 http://manpages.ubuntu.com/manpages/xenial/man1/ogr2ogr.1.html#contenttoc4
 
