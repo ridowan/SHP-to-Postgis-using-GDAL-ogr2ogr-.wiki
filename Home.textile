@@ -1,0 +1,17 @@
+**import data SHP to Postgis (POSTGRESQL) menggunakan GDAL (ogr2ogr)**
+
+<pre>ogr2ogr -nlt POINT  -f "PostgreSQL" "PG:host=ip_host user=username dbname=db_name password=password" file_shp.shp -lco GEOMETRY_NAME=geom -t_srs "EPSG:4326" -lco PRECISION=no -nln nama_table_save -overwrite</pre>
+
+
+
+Ket :
+*  -nlt POINT : Gunakan sesuai dengan geometri shp tsb. Misal jika POINT ya tulis POINT, MULTIPOYGON
+* -lco GEOMETRY_NAME=geom : memberikan nama field geometry dgn nama geom
+* -t_srs "EPSG:4326" : memberikan nilai SRID
+* -lco PRECISION=no : mendisable nilai batas double precision data shp (yes/no)
+* -nln nama_table_save : memberikan nama table hasil import file shp di database
+* -overwrite : menulis ke db
+
+PUSTAKA :
+http://manpages.ubuntu.com/manpages/xenial/man1/ogr2ogr.1.html#contenttoc4
+
